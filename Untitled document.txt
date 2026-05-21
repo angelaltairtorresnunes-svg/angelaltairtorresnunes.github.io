@@ -1,0 +1,1278 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Recursos Naturales y Desarrollo Económico</title>
+
+
+<style>
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+
+body{
+background:linear-gradient(to bottom,#081c15,#1b4332,#2d6a4f);
+color:white;
+overflow-x:hidden;
+}
+
+
+/* HEADER */
+
+
+header{
+background:url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e');
+background-size:cover;
+background-position:center;
+padding:100px 20px;
+text-align:center;
+position:relative;
+}
+
+
+header::before{
+content:"";
+position:absolute;
+inset:0;
+background:rgba(0,0,0,0.6);
+}
+
+
+header .contenido{
+position:relative;
+z-index:2;
+}
+
+
+header h1{
+font-size:55px;
+margin-bottom:20px;
+text-shadow:4px 4px 10px black;
+}
+
+
+header p{
+font-size:24px;
+}
+
+
+/* MENU */
+
+
+nav{
+background:#081c15;
+padding:15px;
+position:sticky;
+top:0;
+z-index:1000;
+text-align:center;
+}
+
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-size:18px;
+transition:0.3s;
+}
+
+
+nav a:hover{
+color:#95d5b2;
+}
+
+
+/* CONTENEDOR */
+
+
+.container{
+width:90%;
+margin:auto;
+padding:40px 0;
+}
+
+
+/* TARJETAS */
+
+
+.tema{
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(8px);
+padding:30px;
+margin-bottom:50px;
+border-radius:20px;
+box-shadow:0 0 20px rgba(0,0,0,0.5);
+transition:0.4s;
+}
+
+
+.tema:hover{
+transform:translateY(-5px);
+}
+
+
+.tema h2{
+font-size:35px;
+margin-bottom:20px;
+color:#d8f3dc;
+}
+
+
+.tema p{
+font-size:18px;
+line-height:1.8;
+margin-top:15px;
+}
+
+
+/* GALERIA */
+
+
+.galeria{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+margin-top:20px;
+justify-content:center;
+}
+
+
+.galeria img{
+width:220px;
+height:150px;
+object-fit:cover;
+border-radius:15px;
+cursor:pointer;
+transition:0.4s;
+border:3px solid #95d5b2;
+}
+
+
+.galeria img:hover{
+transform:scale(1.08);
+}
+
+
+/* INFO IMAGEN */
+
+
+.info{
+display:none;
+margin-top:15px;
+background:#d8f3dc;
+color:#081c15;
+padding:15px;
+border-radius:15px;
+font-weight:bold;
+}
+
+
+/* JUEGOS */
+
+
+.juegos{
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(8px);
+padding:30px;
+border-radius:20px;
+margin-bottom:50px;
+box-shadow:0 0 20px rgba(0,0,0,0.5);
+}
+
+
+.juego{
+background:#1b4332;
+padding:25px;
+margin-top:25px;
+border-radius:15px;
+}
+
+
+.juegos h2{
+font-size:35px;
+color:#d8f3dc;
+}
+
+
+/* BOTONES */
+
+
+button{
+padding:12px 20px;
+border:none;
+border-radius:10px;
+background:#52b788;
+color:white;
+cursor:pointer;
+font-size:16px;
+transition:0.3s;
+margin-top:10px;
+}
+
+
+button:hover{
+background:#74c69d;
+transform:scale(1.05);
+}
+
+
+/* INPUTS */
+
+
+input,select,textarea{
+padding:12px;
+border:none;
+border-radius:10px;
+margin-top:10px;
+}
+
+
+/* MEMORAMA */
+
+
+#memorama{
+display:grid;
+grid-template-columns:repeat(4,90px);
+gap:12px;
+justify-content:center;
+margin-top:20px;
+}
+
+
+.carta{
+width:90px;
+height:90px;
+font-size:30px;
+border-radius:15px;
+background:#40916c;
+}
+
+
+/* FOOTER */
+
+
+footer{
+background:#081c15;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+
+
+</style>
+</head>
+
+
+<body>
+
+
+<header>
+
+
+<div class="contenido">
+
+
+<h1>🌎 Recursos Naturales y Desarrollo Económico</h1>
+
+
+<p>
+Economía, producción, industrialización y comercio internacional
+</p>
+
+
+</div>
+
+
+</header>
+
+
+<nav>
+
+
+<a href="#importancia">Importancia</a>
+<a href="#produccion">Producción</a>
+<a href="#industrializacion">Industrialización</a>
+<a href="#dependencia">Dependencia</a>
+<a href="#exportacion">Exportación</a>
+<a href="#juegos">Mini Juegos</a>
+
+
+</nav>
+
+
+<div class="container">
+
+
+<!-- IMPORTANCIA -->
+
+
+<section class="tema" id="importancia">
+
+
+<h2>🌱 Importancia Económica</h2>
+
+
+<p>
+Los recursos naturales son fundamentales para el desarrollo económico
+de los países. Gracias a ellos se producen alimentos, energía,
+tecnología y materias primas necesarias para la vida diaria.
+</p>
+
+
+<div class="galeria">
+
+
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+onclick="mostrarInfo('info1')">
+
+
+<img src="https://images.unsplash.com/photo-1473773508845-188df298d2d1"
+onclick="mostrarInfo('info2')">
+
+
+<img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e"
+onclick="mostrarInfo('info3')">
+
+
+</div>
+
+
+<div id="info1" class="info">
+Los ríos ayudan a generar energía y abastecer ciudades.
+</div>
+
+
+<div id="info2" class="info">
+La minería proporciona materiales esenciales para la industria.
+</div>
+
+
+<div id="info3" class="info">
+Los bosques producen oxígeno y recursos económicos.
+</div>
+
+
+</section>
+
+
+<!-- PRODUCCION -->
+
+
+<section class="tema" id="produccion">
+
+
+<h2>🏭 Producción y Aprovechamiento</h2>
+
+
+<p>
+La producción transforma recursos naturales en productos útiles.
+El petróleo se convierte en gasolina y el trigo en harina.
+</p>
+
+
+<div class="galeria">
+
+
+<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef"
+onclick="mostrarInfo('info4')">
+
+
+<img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399"
+onclick="mostrarInfo('info5')">
+
+
+<img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231"
+onclick="mostrarInfo('info6')">
+
+
+</div>
+
+
+<div id="info4" class="info">
+La agricultura depende del agua y del suelo fértil.
+</div>
+
+
+<div id="info5" class="info">
+La ganadería es importante para la economía mundial.
+</div>
+
+
+<div id="info6" class="info">
+La energía solar es una fuente renovable moderna.
+</div>
+
+
+</section>
+
+
+<!-- INDUSTRIALIZACION -->
+
+
+<section class="tema" id="industrializacion">
+
+
+<h2>⚙ Industrialización</h2>
+
+
+<p>
+Las industrias transforman materias primas en productos elaborados,
+aumentando el valor económico de los recursos naturales.
+</p>
+
+
+<div class="galeria">
+
+
+<img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952"
+onclick="mostrarInfo('info7')">
+
+
+<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd"
+onclick="mostrarInfo('info8')">
+
+
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475"
+onclick="mostrarInfo('info9')">
+
+
+</div>
+
+
+<div id="info7" class="info">
+Las fábricas transforman materiales en productos.
+</div>
+
+
+<div id="info8" class="info">
+El acero es esencial en construcción e industria.
+</div>
+
+
+<div id="info9" class="info">
+La tecnología depende de minerales y energía.
+</div>
+
+
+</section>
+
+
+<!-- JUEGOS -->
+
+
+<section class="juegos" id="juegos">
+
+
+<h2>🎮 Mini Juegos Educativos</h2>
+
+
+<!-- QUIZ -->
+
+
+<div class="juego">
+
+
+<h3>🧠 Quiz Difícil</h3>
+
+
+<p id="preguntaQuiz"></p>
+
+
+<div id="opcionesQuiz"></div>
+
+
+<p id="resultadoQuiz"></p>
+
+
+<button onclick="iniciarQuiz()">
+Iniciar Quiz
+</button>
+
+
+</div>
+
+
+<!-- MEMORAMA -->
+
+
+<div class="juego">
+
+
+<h3>🃏 Memorama Extremo</h3>
+
+
+<p>
+Encuentra todas las parejas ocultas.
+Las cartas se revuelven automáticamente.
+</p>
+
+
+<div id="memorama"></div>
+
+
+<p id="resultadoMemorama"></p>
+
+
+<button onclick="iniciarMemorama()">
+🔄 Revolver Cartas
+</button>
+
+
+</div>
+
+
+<!-- PEZ -->
+
+
+<div class="juego">
+
+
+<h2>🐟 Evolución del Pez</h2>
+
+
+<p>
+Responde correctamente 10 preguntas para evolucionar el pez.
+Tienes solo 5 vidas.
+</p>
+
+
+<h3 id="pezEstado">🐠 Nivel 1</h3>
+
+
+<p id="vidas">❤️❤️❤️❤️❤️</p>
+
+
+<p id="preguntaPez"></p>
+
+
+<div id="opcionesPez"></div>
+
+
+<p id="mensajePez"></p>
+
+
+<button onclick="iniciarJuegoPez()">
+Iniciar Juego
+</button>
+
+
+</div>
+
+
+</section>
+
+
+<!-- ENCUESTA -->
+
+
+<section class="tema">
+
+
+<h2>📋 Encuesta de Evaluación</h2>
+
+
+<form>
+
+
+<label>¿Qué te pareció el diseño?</label><br>
+
+
+<select>
+<option>Excelente</option>
+<option>Bueno</option>
+<option>Regular</option>
+<option>Malo</option>
+</select>
+
+
+<br><br>
+
+
+<label>¿Qué te parecieron los juegos?</label><br>
+
+
+<select>
+<option>Muy divertidos</option>
+<option>Divertidos</option>
+<option>Normales</option>
+<option>Aburridos</option>
+</select>
+
+
+<br><br>
+
+
+<label>Comentario:</label><br>
+
+
+<textarea rows="5" cols="50"
+placeholder="Escribe tu opinión aquí..."></textarea>
+
+
+<br><br>
+
+
+<button type="submit">
+Enviar Encuesta
+</button>
+
+
+</form>
+
+
+</section>
+
+
+</div>
+
+
+<footer>
+
+
+<h3>🌎 Página Educativa de Recursos Naturales</h3>
+
+
+</footer>
+
+
+<script>
+
+
+/* IMAGENES INTERACTIVAS */
+
+
+function mostrarInfo(id){
+
+
+let info=document.getElementById(id);
+
+
+if(info.style.display=="block"){
+info.style.display="none";
+}else{
+info.style.display="block";
+}
+
+
+}
+
+
+/* QUIZ */
+
+
+let preguntasQuiz=[
+
+
+{
+pregunta:"¿Qué recurso NO es renovable?",
+opciones:["Petróleo","Solar","Viento"],
+correcta:0
+},
+
+
+{
+pregunta:"¿Qué significa exportar?",
+opciones:[
+"Vender productos",
+"Comprar productos",
+"Guardar recursos"
+],
+correcta:0
+},
+
+
+{
+pregunta:"¿Qué actividad transforma materias primas?",
+opciones:[
+"Industrialización",
+"Turismo",
+"Pesca"
+],
+correcta:0
+}
+
+
+];
+
+
+let indiceQuiz=0;
+
+
+function iniciarQuiz(){
+
+
+indiceQuiz=0;
+
+
+mostrarQuiz();
+
+
+}
+
+
+function mostrarQuiz(){
+
+
+if(indiceQuiz>=preguntasQuiz.length){
+
+
+document.getElementById("preguntaQuiz").innerHTML=
+"🎉 Quiz Terminado";
+
+
+document.getElementById("opcionesQuiz").innerHTML="";
+
+
+return;
+
+
+}
+
+
+let p=preguntasQuiz[indiceQuiz];
+
+
+document.getElementById("preguntaQuiz").innerHTML=
+p.pregunta;
+
+
+let html="";
+
+
+for(let i=0;i<p.opciones.length;i++){
+
+
+html+=`
+<button onclick="responderQuiz(${i})">
+${p.opciones[i]}
+</button><br><br>
+`;
+
+
+}
+
+
+document.getElementById("opcionesQuiz").innerHTML=
+html;
+
+
+}
+
+
+function responderQuiz(opcion){
+
+
+let p=preguntasQuiz[indiceQuiz];
+
+
+if(opcion==p.correcta){
+
+
+document.getElementById("resultadoQuiz").innerHTML=
+"✅ Correcto";
+
+
+}else{
+
+
+document.getElementById("resultadoQuiz").innerHTML=
+"❌ Incorrecto";
+
+
+}
+
+
+indiceQuiz++;
+
+
+setTimeout(()=>{
+mostrarQuiz();
+},1000);
+
+
+}
+
+
+/* MEMORAMA */
+
+
+let emojis=[
+
+
+"🌳","🌳",
+"⛽","⛽",
+"🚢","🚢",
+"⚡","⚡",
+"🏭","🏭",
+"🌎","🌎",
+"🌊","🌊",
+"☀️","☀️"
+
+
+];
+
+
+let cartasSeleccionadas=[];
+let bloqueado=false;
+let parejas=0;
+
+
+function revolver(array){
+
+
+for(let i=array.length-1;i>0;i--){
+
+
+let j=Math.floor(Math.random()*(i+1));
+
+
+[array[i],array[j]]=
+[array[j],array[i]];
+
+
+}
+
+
+return array;
+
+
+}
+
+
+function iniciarMemorama(){
+
+
+parejas=0;
+
+
+cartasSeleccionadas=[];
+
+
+document.getElementById("resultadoMemorama")
+.innerHTML="";
+
+
+let tablero=
+document.getElementById("memorama");
+
+
+tablero.innerHTML="";
+
+
+let emojisRevueltos=
+revolver([...emojis]);
+
+
+emojisRevueltos.forEach((emoji)=>{
+
+
+let carta=document.createElement("button");
+
+
+carta.innerHTML="?";
+
+
+carta.classList.add("carta");
+
+
+carta.dataset.valor=emoji;
+
+
+carta.onclick=()=>seleccionarCarta(carta);
+
+
+tablero.appendChild(carta);
+
+
+});
+
+
+}
+
+
+function seleccionarCarta(carta){
+
+
+if(bloqueado) return;
+
+
+if(carta.innerHTML!="?") return;
+
+
+carta.innerHTML=carta.dataset.valor;
+
+
+cartasSeleccionadas.push(carta);
+
+
+if(cartasSeleccionadas.length==2){
+
+
+bloqueado=true;
+
+
+let carta1=cartasSeleccionadas[0];
+let carta2=cartasSeleccionadas[1];
+
+
+if(carta1.dataset.valor==
+carta2.dataset.valor){
+
+
+parejas++;
+
+
+cartasSeleccionadas=[];
+
+
+bloqueado=false;
+
+
+if(parejas==8){
+
+
+document.getElementById("resultadoMemorama")
+.innerHTML=
+"🎉 ¡Ganaste el memorama extremo!";
+
+
+}
+
+
+}else{
+
+
+setTimeout(()=>{
+
+
+carta1.innerHTML="?";
+carta2.innerHTML="?";
+
+
+cartasSeleccionadas=[];
+
+
+bloqueado=false;
+
+
+},900);
+
+
+}
+
+
+}
+
+
+}
+
+
+iniciarMemorama();
+
+
+/* PEZ */
+
+
+let preguntasPez=[
+
+
+{
+pregunta:"¿Qué recurso produce gasolina?",
+opciones:["Petróleo","Agua","Madera"],
+correcta:0
+},
+
+
+{
+pregunta:"¿Qué significa importar?",
+opciones:[
+"Comprar del extranjero",
+"Vender productos",
+"Fabricar recursos"
+],
+correcta:0
+},
+
+
+{
+pregunta:"¿Qué recurso es renovable?",
+opciones:[
+"Energía Solar",
+"Carbón",
+"Petróleo"
+],
+correcta:0
+},
+
+
+{
+pregunta:"¿Qué actividad transforma materias primas?",
+opciones:[
+"Industrialización",
+"Pesca",
+"Turismo"
+],
+correcta:0
+},
+
+
+{
+pregunta:"¿Qué recurso usa la agricultura?",
+opciones:[
+"Agua",
+"Acero",
+"Plástico"
+],
+correcta:0
+},
+
+
+{
+pregunta:"¿Qué recurso contamina más?",
+opciones:[
+"Petróleo",
+"Solar",
+"Eólica"
+],
+correcta:0
+},
+
+
+{
+pregunta:"¿Qué transporta exportaciones?",
+opciones:[
+"Barcos",
+"Bicicletas",
+"Globos"
+],
+correcta:0
+},
+
+
+{
+pregunta:"¿Qué recurso se extrae de minas?",
+opciones:[
+"Minerales",
+"Electricidad",
+"Oxígeno"
+],
+correcta:0
+},
+
+
+{
+pregunta:"¿Qué país exporta petróleo?",
+opciones:[
+"Arabia Saudita",
+"Nepal",
+"Islandia"
+],
+correcta:0
+},
+
+
+{
+pregunta:"¿Qué actividad usa recursos naturales?",
+opciones:[
+"Agricultura",
+"Turismo",
+"Marketing"
+],
+correcta:0
+}
+
+
+];
+
+
+let indicePez=0;
+let vidas=5;
+let correctas=0;
+
+
+function iniciarJuegoPez(){
+
+
+indicePez=0;
+vidas=5;
+correctas=0;
+
+
+document.getElementById("vidas").innerHTML=
+"❤️❤️❤️❤️❤️";
+
+
+document.getElementById("pezEstado").innerHTML=
+"🐠 Nivel 1";
+
+
+mostrarPreguntaPez();
+
+
+}
+
+
+function mostrarPreguntaPez(){
+
+
+if(correctas>=10){
+
+
+document.getElementById("pezEstado").innerHTML=
+"🐉 PEZ EVOLUCIONADO";
+
+
+document.getElementById("preguntaPez").innerHTML=
+"🎉 GANASTE";
+
+
+document.getElementById("opcionesPez").innerHTML="";
+
+
+return;
+
+
+}
+
+
+if(vidas<=0){
+
+
+document.getElementById("pezEstado").innerHTML=
+"☠️ PEZ MUERTO";
+
+
+document.getElementById("preguntaPez").innerHTML=
+"GAME OVER";
+
+
+document.getElementById("opcionesPez").innerHTML="";
+
+
+return;
+
+
+}
+
+
+let p=preguntasPez[indicePez];
+
+
+document.getElementById("preguntaPez").innerHTML=
+p.pregunta;
+
+
+let html="";
+
+
+for(let i=0;i<p.opciones.length;i++){
+
+
+html+=`
+<button onclick="responderPez(${i})">
+${p.opciones[i]}
+</button><br><br>
+`;
+
+
+}
+
+
+document.getElementById("opcionesPez").innerHTML=
+html;
+
+
+}
+
+
+function responderPez(opcion){
+
+
+let p=preguntasPez[indicePez];
+
+
+if(opcion==p.correcta){
+
+
+correctas++;
+
+
+document.getElementById("mensajePez").innerHTML=
+"✅ Correcto";
+
+
+if(correctas>=3){
+document.getElementById("pezEstado").innerHTML=
+"🐟 Nivel 2";
+}
+
+
+if(correctas>=6){
+document.getElementById("pezEstado").innerHTML=
+"🐡 Nivel 3";
+}
+
+
+if(correctas>=10){
+document.getElementById("pezEstado").innerHTML=
+"🐉 Nivel Máximo";
+}
+
+
+}else{
+
+
+vidas--;
+
+
+document.getElementById("mensajePez").innerHTML=
+"❌ Incorrecto";
+
+
+let corazones="";
+
+
+for(let i=0;i<vidas;i++){
+corazones+="❤️";
+}
+
+
+document.getElementById("vidas").innerHTML=
+corazones;
+
+
+}
+
+
+indicePez++;
+
+
+if(indicePez>=preguntasPez.length){
+indicePez=0;
+}
+
+
+setTimeout(()=>{
+mostrarPreguntaPez();
+},1000);
+
+
+}
+
+
+</script>
+
+
+</body>
+</html>
